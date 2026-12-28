@@ -497,6 +497,9 @@ public class GTFOMaterialHandler {
     public static final Material GrapeExtract = fluidBuilder(21628, "grape_extract")
             .color(0xa83351)
             .build();
+    public static final Material CastorOil = fluidBuilder(21629, "castor_oil")
+            .color(0xd9d08b)
+            .build();
 
     public static final Material SweetenedDilutedCaneSyrupMixture = fluidBuilder(21970,
             "sweetened_diluted_cane_syrup_mixture")

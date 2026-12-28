@@ -681,6 +681,8 @@ metaitem.seed.soy.name=Soybean Seeds
 metaitem.seed.tomato.name=Tomato Seeds
 metaitem.seed.grape.name=Grape Seeds
 metaitem.seed.cucumber.name=Cucumber Seeds
+metaitem.component.castor_bean.name=Castor Beans
+metaitem.component.castor_bean.tooltip=A great source of ω−3!
 
 metaitem.seed.onion.tooltip=For growing YoungOnions
 
@@ -916,6 +918,7 @@ gregtech.material.gtfo_sodium_hypochlorite=Sodium Hypochlorite
 gregtech.material.gtfo_nitrophenols=Nitrophenols
 gregtech.material.gtfo_aniline=Aniline
 gregtech.material.paracetamol=Paracetamol
+gregtech.material.gtfo_castor_oil=Castor Oil
 
 gregtechfoodoption.crop.agricraft.info=Hey there! I see you're reading this, for some reason. This crop, uh, does stuff. It's probably important. Also, sorry about the completely broken page; it looks *way* too hard to fix right now. And yes, this tooltip isn't specific at all to any GTFO crop.
 metaitem.food.plutonium_241_caplet.name=Plutonium-241 Caplet
@@ -1111,6 +1114,7 @@ tile.gtfo_crop_black_pepper.name=Black Pepper
 tile.gtfo_crop_rice.name=Rice
 tile.gtfo_crop_white_grape.name=White Grape
 tile.gtfo_crop_cotton.name=Cotton
+tile.gtfo_crop_castor_bean.name=Castor Bean
 
 lacing.item_list.name=Lacing Recipe
 gregtechfoodoption.lacing.info.1=Applies effect:

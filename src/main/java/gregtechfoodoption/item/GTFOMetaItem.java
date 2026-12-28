@@ -425,6 +425,8 @@ public class GTFOMetaItem extends MetaItem<GTFOMetaItem.GTFOMetaValueItem> imple
     public static MetaItem<?>.MetaValueItem SANDWICH_VIBRANT;
     public static MetaItem<?>.MetaValueItem APPLE_CIDER;
 
+    public static MetaItem<?>.MetaValueItem CASTOR_BEAN;
+
     public GTFOMetaItem() {
         super((short) 0);
     }
@@ -1334,6 +1336,12 @@ public class GTFOMetaItem extends MetaItem<GTFOMetaItem.GTFOMetaValueItem> imple
         WHITE_GRAPE_SEED = addItem(321, "seed.white_grape");
         WHITE_GRAPE_SEED.addComponents(new GTFOCropSeedBehaviour(GTFOCrops.CROP_WHITE_GRAPE,
                 WHITE_GRAPE_SEED.getStackForm(), WHITE_GRAPES.getStackForm()));
+        CASTOR_BEAN = addItem(359, "component.castor_bean");
+        CASTOR_BEAN.addComponents(new GTFOCropSeedBehaviour(GTFOCrops.CROP_CASTOR_BEAN,
+                CASTOR_BEAN.getStackForm(), CASTOR_BEAN.getStackForm()),
+                new GTFOFoodStats(1, 1f).nutrients(0f, 0f, 0f, 0f, 1f)
+                        .setPotionEffects(new RandomPotionEffect(MobEffects.WITHER, 800, 5, 100)));
+
         COTTON = addItem(9001, "component.cotton");
         COTTON_SEED = addItem(9000, "seed.cotton");
         COTTON_SEED.addComponents(
