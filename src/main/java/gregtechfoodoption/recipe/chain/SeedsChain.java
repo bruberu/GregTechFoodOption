@@ -135,6 +135,9 @@ public class SeedsChain {
         ModHandler.addShapedRecipe("gtfo_seed_white_grapes_ungenerify", WHITE_GRAPE_SEED.getStackForm(2),
                 "  S", " S ", "   ",
                 'S', GTFOMetaItem.UNKNOWN_SEED);
+        ModHandler.addShapedRecipe("gtfo_seed_castor_bean_ungenerify", CASTOR_BEAN.getStackForm(2),
+                "   ", "SS ", "   ",
+                'S', GTFOMetaItem.UNKNOWN_SEED);
         ModHandler.addShapedRecipe("gtfo_seed_cotton_ungenerify", COTTON_SEED.getStackForm(2),
                 "   ", "   ", " SS",
                 'S', GTFOMetaItem.UNKNOWN_SEED);
@@ -178,6 +181,11 @@ public class SeedsChain {
                 .circuitMeta(2)
                 .output(OrePrefix.dustSmall, Wood)
                 .fluidOutputs(RawSoybeanOil.getFluid(50))
+                .buildAndRegister();
+
+        RecipeMaps.EXTRACTOR_RECIPES.recipeBuilder().EUt(2).duration(30)
+                .input(CASTOR_BEAN)
+                .fluidOutputs(CastorOil.getFluid(25))
                 .buildAndRegister();
 
         RecipeMaps.MIXER_RECIPES.recipeBuilder().EUt(24).duration(20)
