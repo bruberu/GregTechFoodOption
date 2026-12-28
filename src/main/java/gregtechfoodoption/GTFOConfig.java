@@ -12,6 +12,9 @@ public class GTFOConfig {
     @Config.Comment("Show tooltips always, regardless of what keys are held?")
     public static boolean showTooltipsAlways = true;
 
+    @Config.Comment("Turns off all GTFO-specific recipes when false. Useful for packmakers.")
+    public static boolean addRecipes = true;
+
     @Config.Comment("Chain Options")
     public static GTFOChainsConfig gtfoChainsConfig = new GTFOChainsConfig();
 

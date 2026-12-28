@@ -90,8 +90,10 @@ public class CommonProxy {
             GTFONutritionCompatibility.init();
         }
 
-        GTFOLog.logger.info("Removing recipes during post init (thanks Ender IO!)");
-        GTFORecipeRemoval.init();
+        if (GTFOConfig.addRecipes) {
+            GTFOLog.logger.info("Removing recipes during post init (thanks Ender IO!)");
+            GTFORecipeRemoval.init();
+        }
     }
 
     @SubscribeEvent
@@ -147,14 +149,18 @@ public class CommonProxy {
 
     @SubscribeEvent(priority = EventPriority.NORMAL)
     public static void registerRecipes(RegistryEvent.Register<IRecipe> event) {
-        GTFOLog.logger.info("Registering recipe normal...");
-        GTFORecipeAddition.init();
+        if (GTFOConfig.addRecipes) {
+            GTFOLog.logger.info("Registering recipe normal...");
+            GTFORecipeAddition.init();
+        }
     }
 
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void registerLowRecipes(RegistryEvent.Register<IRecipe> event) {
-        GTFOLog.logger.info("Registering recipe low...");
-        GTFORecipeAddition.lowInit();
+        if (GTFOConfig.addRecipes) {
+            GTFOLog.logger.info("Registering recipe low...");
+            GTFORecipeAddition.lowInit();
+        }
     }
 
     @SubscribeEvent(priority = EventPriority.LOW)
@@ -176,9 +182,10 @@ public class CommonProxy {
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void registerRecipesLowest(RegistryEvent.Register<IRecipe> event) {
-        GTFOLog.logger.info("Registering recipe very low...");
-
-        GTFORecipeAddition.compatInit();
+        if (GTFOConfig.addRecipes) {
+            GTFOLog.logger.info("Registering recipe very low...");
+            GTFORecipeAddition.compatInit();
+        }
     }
 
     @SubscribeEvent
