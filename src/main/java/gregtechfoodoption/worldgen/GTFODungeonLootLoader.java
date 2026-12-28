@@ -74,7 +74,7 @@ public class GTFODungeonLootLoader {
             NBTTagCompound comp = new NBTTagCompound();
             NBTTagCompound foodStats = new NBTTagCompound();
             foodStats.setBoolean("5dkcap/2/4/", true); // Cyanide :)
-            comp.setTag("foodStats", foodStats);
+            comp.setTag("gtfoStats", foodStats);
             copy.setTagCompound(comp);
 
             ChestGenHooks.addItem(LootTableList.CHESTS_ABANDONED_MINESHAFT, copy, min, max, weight / 3);
@@ -96,7 +96,7 @@ public class GTFODungeonLootLoader {
             NBTTagCompound comp = new NBTTagCompound();
             NBTTagCompound foodStats = new NBTTagCompound();
             foodStats.setBoolean("5dkcap/2/4/", true); // Cyanide :)
-            comp.setTag("foodStats", foodStats);
+            comp.setTag("gtfoStats", foodStats);
             copy.setTagCompound(comp);
 
             ChestGenHooks.addItem(LootTableList.CHESTS_JUNGLE_TEMPLE, copy, min, max, weight);
